@@ -1,0 +1,19 @@
+# Tensor Core Programming
+
+A structured learning journey through deep learning systems, CUDA, Tensor Core programming, GPU libraries, and GPU compiler engineering.
+
+## References used
+
+- [GPU MODE lectures](https://github.com/gpu-mode/lectures)
+- [NVIDIA CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)
+- [PyTorch documentation](https://docs.pytorch.org/docs/stable/)
+- [PyTorch Tensor Views](https://docs.pytorch.org/docs/stable/tensor_view.html)
+- [PyTorch C++ TensorImpl source](https://github.com/pytorch/pytorch/blob/main/c10/core/TensorImpl.h)
+- [NVIDIA CUTLASS](https://github.com/NVIDIA/cutlass)
+- [CuTe documentation — Layouts](https://docs.nvidia.com/cutlass/latest/media/docs/cpp/cute/01_layout.html)
+- [Triton documentation](https://triton-lang.org/main/index.html)
+
+## Daily progress
+
+### Day 1 (13th Dec 2026): [Tensors, Memory and Layouts](https://drive.google.com/file/d/1f8MXiQT7H_G1edmTl6WC0WLJfGlzSeC9/view?usp=sharing)
+
