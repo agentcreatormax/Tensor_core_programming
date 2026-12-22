@@ -16,4 +16,5 @@ A structured learning journey through deep learning systems, CUDA, Tensor Core p
 ## Daily progress
 
 ### Day 1 (13th Dec 2026): [Tensors, Memory and Layouts](https://drive.google.com/file/d/1f8MXiQT7H_G1edmTl6WC0WLJfGlzSeC9/view?usp=sharing)
+### Day 2 (15th Dec 2026): [PyTorch internals, Autograd, Computational graphs](https://drive.google.com/file/d/1SOFQRPi1zhf3X-g5L3etLmvD43AumjLL/view?usp=sharing)
 
