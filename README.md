@@ -18,3 +18,4 @@ A structured learning journey through deep learning systems, CUDA, Tensor Core p
 ### Day 1 (13th Dec 2026): [Tensors, Memory and Layouts](https://drive.google.com/file/d/1f8MXiQT7H_G1edmTl6WC0WLJfGlzSeC9/view?usp=sharing)
 ### Day 2 (15th Dec 2026): [PyTorch internals, Autograd, Computational graphs](https://drive.google.com/file/d/1SOFQRPi1zhf3X-g5L3etLmvD43AumjLL/view?usp=sharing)
 ### Day 3 (23th Dec 2026): [DL from systems perspective, Convolutions](https://drive.google.com/file/d/1gps71YtrBDlXExpFtNVBzcFTTk0DQjcg/view?usp=sharing)
+### Day 4 (24th Dec 2026): [GPU Architecture](https://drive.google.com/file/d/1VbDvCWNGHNcSmYaIOt80XuAEsIEikOnk/view?usp=sharing)
